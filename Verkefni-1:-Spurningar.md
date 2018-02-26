@@ -30,4 +30,4 @@
 9) Internet Protocol Version 6 er protocolið sem tekur við af IPV4. Helsti munurinn er sá að í IPV4 voru notuð 4 octects. Sem gerði IPV4 kleift að mynda u.þ.b 7 milljarða mismunandi IP tala. Þó svo að það hljómi sem nægilegt magn þá dugar það bara ekki í tækniöldinni sem við búum í þar sem hver manneskja er kannski með 2 eða 3 nettengd tæki sem hvert og eitt þarf IP tölu til að auðkenna sig á internetinu. IPV6 tæklar þennan vanda með því að nota Sextánundakerfið í stað Tugakerfisins. Í IPV4 voru notuð 4 octects. Hvert octect var með 255 sem hámarksgildi. Sem þýddi að 255^4 var stærsta IP tala sem IPV4 gat myndað. IPV6 bætir við "octet" sem kallast reyndar "hextet" í þessu tilfelli þar sem Sextánundakerfið er notað. IPV6 styður 3.4×10^38 mismunandi IP tölur. Helstu kostir IPV6 eru t.d að NAT tilheyrir sögunni. Gallar þess eru að í fyrstu getur verið erfiðara að vinna með og skilja það þar sem Sextándakerfið getur verið flóknara að skilja og lesa.
 
 
-10)http://159.89.143.148:5000/
+10) http://178.62.35.57:5000/
