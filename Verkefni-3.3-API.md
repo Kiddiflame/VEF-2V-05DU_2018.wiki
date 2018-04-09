@@ -22,6 +22,8 @@ XML `<order>
     <custphone>573-111-1111</custphone>
 </order>`
 
+3) Physical lagið er byggt til að meðhöndla hrá gögn með "physical" tengingu. Data-link lagið meðhöndlar tengingu og færslu gagna milli tvemur "nodes" svo lög fyrir ofan fyrstu tvö geta nýtt þau án error-a. Network lagið stjórnar subnetinu og ákveður útfrá server stöðu í hvaða röð hlutir gerast, stjórnar hraða beiðnum notenda o.fl. Transport lagið stjórnar að gögn eru sent í réttri röð, án error-a eða endurtekninga til annarra geymslu-miðla. Session-lagið leyfir tengingu milli tveggja eða fleiri forrita sem keyra á mismunandi stöðum eða hraða. Application lagið gerir notendum og tölvum kleyft að tengjast og nýta sér vefræn forrit eða functions
+
 4) Restful API er API sem eru byggð til að nota HTTP til að senda GET, PUT, POST og DELETE beiðnir
 
 --Verklegt--
