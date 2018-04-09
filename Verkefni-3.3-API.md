@@ -25,7 +25,9 @@ XML `<order>
 4) Restful API er API sem eru byggð til að nota HTTP til að senda GET, PUT, POST og DELETE beiðnir
 
 --Verklegt--
-7) {
+
+7) 
+{
   "id": 13158665,
   "created_at": "2011/04/06 15:37:43 +0000",
   "user_id": 3699101,
